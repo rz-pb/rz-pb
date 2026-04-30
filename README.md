@@ -15,7 +15,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-
-This is going to be a minor update 1 on dev branch. Let's see how it changes the files here and there.
-
-This is going to be a minor update 2 on dev branch.
+This is me! and I'll add more materials here soon!
